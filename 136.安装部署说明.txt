@@ -1,0 +1,8 @@
+136项目部署步骤：
+1.安装mysql5.7，安装安装navicat，连接mysql，创建数据库springboot65sq2，导入sql脚本
+2.安装idea专业版，导入代码
+3.安装jdk1.8
+4.修改resources目录下的application.yml文件，修改配置文件里的数据库名称springboot65sq2和对应的用户名密码
+5.安装node14.14.0，切换到目录resources/admin/admin下面，执行npm i，然后执行npm run build，如果安装失败，检查package.json,修改node-sass的版本号为4.14.1
+6.idea，点击右上角绿色爬虫启动项目
+7.打开readme里面，找到访问地址和登录的用户名
